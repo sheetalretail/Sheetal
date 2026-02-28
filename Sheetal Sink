@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHEETAL SINKS | Premium Stainless Steel Kitchen Sink</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#fff;color:#333;scroll-behavior:smooth;}
+section{padding:70px 20px;}
+.container{max-width:1200px;margin:auto;}
+h1,h2{text-align:center;font-weight:700;}
+.btn{
+    display:inline-block;
+    padding:14px 35px;
+    background:linear-gradient(135deg,#d9d9d9,#8c8c8c);
+    color:#fff;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+.btn:hover{transform:scale(1.07);}
+
+/* HERO */
+.hero{
+    background:url('https://i.ibb.co/kgc8D6hx/final.jpg') center/cover no-repeat;
+    color:#fff;
+    text-align:center;
+    padding:140px 20px;
+    position:relative;
+}
+.hero::after{
+    content:'';
+    position:absolute;
+    top:0;left:0;width:100%;height:100%;
+    background:rgba(0,0,0,0.65);
+}
+.hero-content{position:relative;z-index:2;}
+.hero h1{font-size:42px;margin-bottom:15px;}
+.hero p{margin-bottom:25px;font-size:18px;}
+
+/* GALLERY */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.gallery img{
+    width:100%;
+    border-radius:12px;
+    cursor:pointer;
+    transition:0.4s;
+}
+.gallery img:hover{transform:scale(1.08);}
+
+/* LIGHTBOX */
+.lightbox{
+    position:fixed;
+    top:0;left:0;width:100%;height:100%;
+    background:rgba(0,0,0,0.85);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+}
+.lightbox img{
+    max-width:90%;
+    max-height:85%;
+    border-radius:10px;
+}
+.lightbox:active{display:none;}
+
+/* BENEFITS */
+.benefits{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+.card{
+    background:#f7f7f7;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    transition:0.3s;
+    box-shadow:0 8px 20px rgba(0,0,0,0.05);
+}
+.card:hover{transform:translateY(-10px);}
+.card i{font-size:28px;color:#999;margin-bottom:10px;}
+
+/* TABLE */
+.specs table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:30px;
+}
+.specs td{
+    padding:15px;
+    border-bottom:1px solid #ddd;
+}
+
+/* INSTALL */
+.install img{
+    width:100%;
+    border-radius:15px;
+    margin-top:30px;
+}
+
+/* BADGES */
+.badges{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    margin-top:30px;
+}
+.badge{
+    background:#eee;
+    padding:15px 30px;
+    border-radius:30px;
+    font-weight:600;
+}
+
+/* DEALER */
+.dealer{text-align:center;}
+
+/* WHATSAPP FLOAT */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:#fff;
+    padding:15px 22px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* FOOTER */
+footer{
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+.hero h1{font-size:28px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-content container">
+<h1>The Perfect Sink for Every Modern Kitchen</h1>
+<p>Heavy-Duty 304 Stainless Steel | Noise-Proof | Scratch Resistant</p>
+<a href="#specs" class="btn">BUY NOW</a>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section>
+<div class="container">
+<h2>Product Gallery</h2>
+<div class="gallery">
+<img src="https://i.ibb.co/twSFRvvw/31-WD1rt-Hd7-L.jpg">
+<img src="https://i.ibb.co/3YSzRcF7/61fo-Jpc-Uo-L-UF1000-1000-QL80.jpg">
+<img src="https://i.ibb.co/tTZg6ksK/61i-Pek-GN8-XL-AC-UF350-350-QL80.jpg">
+<img src="https://i.ibb.co/4RzYjNsn/61x-Wjo-Rui-JL-AC-UF350-350-QL80.jpg">
+<img src="https://i.ibb.co/67yJhKBf/Chat-GPT-Image-Feb-19-2026-03-41-36-PM.png">
+<img src="https://i.ibb.co/4wrMDXNx/Chat-GPT-Image-Feb-19-2026-03-47-33-PM.png">
+<img src="https://i.ibb.co/j95nQRP0/Chat-GPT-Image-Feb-19-2026-03-53-51-PM.png">
+<img src="https://i.ibb.co/3PvdcZH/Chat-GPT-Image-Feb-19-2026-04-00-32-PM.png">
+<img src="https://i.ibb.co/vxcbrP7q/Chat-GPT-Image-Feb-19-2026-04-04-06-PM.png">
+<img src="https://i.ibb.co/1Gsg2Cyt/FINAL.png">
+<img src="https://i.ibb.co/yFV7BQLQ/handmade-kitchen-sink.jpg">
+<img src="https://i.ibb.co/XZ6zg01P/KS-SH30189-SBM-2-512x512.jpg">
+<img src="https://i.ibb.co/kgc8D6hx/final.jpg">
+</div>
+</div>
+</section>
+
+<!-- BENEFITS -->
+<section>
+<div class="container">
+<h2>Why Choose SHEETAL SINKS?</h2>
+<div class="benefits">
+<div class="card">✔ Extra Thick 304 Stainless Steel</div>
+<div class="card">✔ Sound-Proof Rubber Pads on All Exterior Sides</div>
+<div class="card">✔ Deep Single Bowl Design</div>
+<div class="card">✔ Easy Drainage System</div>
+<div class="card">✔ Anti-Corrosion Finish</div>
+</div>
+</div>
+</section>
+
+<!-- SPECIFICATIONS -->
+<section id="specs" class="specs" style="background:#f9f9f9;">
+<div class="container">
+<h2>Specifications</h2>
+<table>
+<tr><td><strong>Dimensions</strong></td><td>24" X 18" X 10"</td></tr>
+<tr><td><strong>Thickness</strong></td><td>1MM</td></tr>
+<tr><td><strong>Installation Type</strong></td><td>UNDERMOUNT</td></tr>
+<tr><td><strong>Warranty</strong></td><td>7 YEARS</td></tr>
+</table>
+</div>
+</section>
+
+<!-- INSTALLATION -->
+<section class="install">
+<div class="container">
+<h2>Perfect Undermount Installation</h2>
+<p style="text-align:center;margin-top:10px;">
+Perfect undermount installation for seamless kitchen finish.
+</p>
+<img src="https://i.ibb.co/yFV7BQLQ/handmade-kitchen-sink.jpg">
+</div>
+</section>
+
+<!-- TRUST BADGES -->
+<section style="background:#f9f9f9;">
+<div class="container">
+<h2>Trusted Quality</h2>
+<div class="badges">
+<div class="badge">✔ 7 Year Warranty</div>
+<div class="badge">✔ Quality Tested</div>
+<div class="badge">✔ Fast Delivery</div>
+</div>
+</div>
+</section>
+
+<!-- DEALER -->
+<section class="dealer">
+<div class="container">
+<h2>Dealer & Bulk Inquiry</h2>
+<p>Interior Designers, Builders & Dealers — Contact us for special pricing.</p>
+<br>
+<a href="https://wa.me/919938005456" class="btn">Contact on WhatsApp</a>
+</div>
+</section>
+
+<a href="https://wa.me/919938005456" class="whatsapp">Chat Now</a>
+
+<footer>
+© 2026 SHEETAL SINKS | Premium Stainless Steel Kitchen Solutions
+</footer>
+
+<!-- LIGHTBOX SCRIPT -->
+<div class="lightbox" id="lightbox">
+<img src="">
+</div>
+
+<script>
+const images = document.querySelectorAll('.gallery img');
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = lightbox.querySelector('img');
+
+images.forEach(img=>{
+    img.addEventListener('click', ()=>{
+        lightbox.style.display = 'flex';
+        lightboxImg.src = img.src;
+    });
+});
+
+lightbox.addEventListener('click', ()=>{
+    lightbox.style.display = 'none';
+});
+</script>
+
+</body>
+</html>
